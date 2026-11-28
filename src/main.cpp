@@ -11,7 +11,7 @@ class $modify(LevelInfoLayer) {
         if (!LeftSideMenu) {
             return false;
         }
-		auto DeleteButton = LeftSideMenu->getChildByID("delete-button");
+		auto DeleteButton = LeftSideMenu->getChildByID("delete-server-button");
         if (!DeleteButton) {
         } else {
             LeftSideMenu->removeChild(DeleteButton);
@@ -23,12 +23,10 @@ class $modify(LevelInfoLayer) {
         if (!RightSideMenu) {
             return false;
         }
-        auto DeleteButton2 = RightSideMenu->getChildByID("delete-button");
+        auto DeleteButton2 = RightSideMenu->getChildByID("delete-server-button");
         auto value = Mod::get()->getSettingValue<bool>("moderator-button-disabled");
         if (value && DeleteButton2 != nullptr) {
-            DeleteButton2->setID("normal-delete-button"); //Both delete buttons have the same name
-            RightSideMenu->removeChildByID("delete-button"); //Delete the correct button
-            DeleteButton2->setID("delete-button"); //Rename the top right delete button back
+            RightSideMenu->removeChildByID("delete-server-button");
             RightSideMenu->updateLayout();
         }
         return true;
