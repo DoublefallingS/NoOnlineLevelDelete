@@ -1,9 +1,9 @@
 {
-	"geode": ">=v6.0.0",
+	"geode": "6.0.0",
 	"gd": {
-		"win": ">=2.209",
-		"android": ">=2.209",
-		"mac": ">=2.209"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091"
 	},
 	"version": "v1.0.8",
 	"id": "doublefallings.noonlineleveldelete",
@@ -12,7 +12,7 @@
 	"description": "Hides the button to delete your online levels to prevent accidents.",
 	"repository": "https://github.com/DoublefallingS/NoOnlineLevelDelete",
 	"dependencies": {
-        "geode.node-ids": ">=v1.24.0"
+        "geode.node-ids": "v1.24.0"
     },
 	"settings": {
         "moderator-button-disabled": {
