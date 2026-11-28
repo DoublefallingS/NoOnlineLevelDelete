@@ -1,3 +1,7 @@
+# v1.0.8
+
+ * Updated mod for use for Geode v6.0.0
+
 # v1.0.7
 
  * Fixed the mod causing crashes upon entering a current Daily, Weekly, or Event level (top-right delete button does not exist on those menus)
