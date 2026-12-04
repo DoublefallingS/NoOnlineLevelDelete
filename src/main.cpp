@@ -14,7 +14,7 @@ class $modify(LevelInfoLayer) {
 		auto DeleteButton = LeftSideMenu->getChildByID("delete-server-button");
         if (!DeleteButton) {
         } else {
-            LeftSideMenu->removeChild(DeleteButton);
+            DeleteButton->setVisible(false);
             LeftSideMenu->updateLayout();
         }
 
@@ -26,7 +26,7 @@ class $modify(LevelInfoLayer) {
         auto DeleteButton2 = RightSideMenu->getChildByID("delete-server-button");
         auto value = Mod::get()->getSettingValue<bool>("moderator-button-disabled");
         if (value && DeleteButton2 != nullptr) {
-            RightSideMenu->removeChildByID("delete-server-button");
+            DeleteButton2->setVisible(false);
             RightSideMenu->updateLayout();
         }
         return true;
