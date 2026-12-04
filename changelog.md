@@ -1,3 +1,7 @@
+# v1.0.9
+
+ * Mod now hides the delete buttons instead of removing them from the nodes
+
 # v1.0.8
 
  * Updated mod for use for Geode v6.0.0
